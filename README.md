@@ -2,9 +2,19 @@
 
 **Aktuelle Veröffentlichung ohne BETA-Kennzeichnung** · ESPHome-Dashboard für das GUITION-4848S040 (ESP32-S3, 480 × 480 Pixel)
 
-[**Einrichtungsassistent**](https://huehnerfluesterer.github.io/tourne-control/einrichten.html) · [**Bilder und Funktionen**](https://huehnerfluesterer.github.io/tourne-control/demo.html) · [**Installationsanleitung (PDF)**](docs/ANLEITUNG.pdf) · [**Anleitung als Markdown**](docs/ANLEITUNG.md)
+[**Einrichtungsassistent**](https://huehnerfluesterer.github.io/tourne-control/einrichten.html) · [**Interaktive Display-Demo**](https://huehnerfluesterer.github.io/tourne-control/demo.html) · [**Kurzanleitung (1 Seite)**](docs/KURZANLEITUNG.pdf) · [**Installationsanleitung (PDF)**](docs/ANLEITUNG.pdf) · [**Anleitung als Markdown**](docs/ANLEITUNG.md)
 
 > **Status:** Dies ist die regulär benannte Version **3.6.2**. Die YAML wurde auf Struktur, Abhängigkeiten und Bilddateien geprüft. Eine vollständige ESPHome-Kompilierung und ein systematischer Praxistest aller 16 Gerätevarianten sind noch **nicht** nachgewiesen. Die Versionsbezeichnung ist keine Zertifizierung der Hardwarekompatibilität.
+
+## Interaktive Browser-Demo ausprobieren
+
+![Interaktive Browser-Demo mit verstellbaren Messwerten](assets/vorschau_jpg/live-demo-browser.jpg)
+
+[**Tourne Control 3.6.2 direkt im Browser testen**](https://huehnerfluesterer.github.io/tourne-control/demo.html)
+
+Die neue `demo.html` simuliert das 480 × 480-Display mit **anklickbaren Kacheln**, Hamburger-Menü, Zurück-Pfeilen und allen 16 Seiten. Rechts kannst du Wasserstand, Batterieladung, Solar-/Ladeleistung, Temperaturen, Luftfeuchtigkeit und Wasserverbrauch ändern. Die Testszenarien **Normal**, **Wasser kritisch**, **Batterie niedrig**, **Sensoren fehlen** und **Alles voll** zeigen Warnungen und Werte in Echtzeit. Auch die Bluetooth-Umgebungsliste, die Shelly-Zuordnung und Warnschwellen sind als Simulation bedienbar.
+
+**Hinweis:** Diese Web-Demo nutzt **ausschließlich erfundene Beispielwerte** und baut keine Verbindung zum GUITION, Victron, Shelly oder SuperSense auf. Sie ist eine grafische und funktionale Nachbildung für Browser, kein ESPHome-Emulator. Die Firmwaredateien bleiben unabhängig davon unverändert.
 
 ## Das Display
 

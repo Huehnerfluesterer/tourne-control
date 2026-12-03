@@ -10,3 +10,8 @@
 - Neu: GitHub-Pages-Einrichtungsassistent für 16 Kombinationen, bebilderte README, HTML-Galerie und Installationsanleitung.
 
 **Prüfstatus:** Struktur-/Gerätevarianten-Prüfung abgeschlossen; vollständige ESPHome-Kompilierung und umfassende Hardwaretests stehen noch aus. Keine Aussage über zertifizierte Stabilität.
+
+### Web-Demo (gleiche Firmware-Version 3.6.2)
+
+- Interaktive `demo.html` mit simulierten Messwerten, Szenarien und Navigation über alle 16 Seiten.
+- Startseite und README verlinken die Demo. Kein Eingriff in ESPHome-Firmware oder Konfiguration.

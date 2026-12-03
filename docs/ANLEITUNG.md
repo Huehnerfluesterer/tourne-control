@@ -52,6 +52,10 @@ Die Ladegeräteseite zeigt DC-Ladeleistung (W), Ladespannung (V), Ladestrom (A) 
 
 Die Einstellungsseite enthält Version, Tankgröße, SuperSense-Diagnose, Victron-Geräte und Warnschwellen sowie die Tasten **Tag** und **Nacht**.
 
+## Browser-Demo ohne Hardware ausprobieren
+
+Öffne im Browser [`demo.html`](../demo.html) oder über GitHub Pages die **interaktive Display-Demo**. Du kannst die sechs Startkacheln, die vier Hamburger-Einträge und die Unterseiten ausprobieren. Rechts befinden sich Schieberegler für simulierte Wasser-, Strom-, Solar- und Klimawerte sowie verschiedene Warnszenarien. Es werden **keine echten Bluetooth-Geräte** verwendet; das Ergebnis ist kein Test der ESPHome-Firmware.
+
 ## 3. Generator verwenden
 
 1. `einrichten.html` auf der GitHub-Pages-Seite öffnen. Du kannst die HTML-Datei auch lokal im Browser öffnen.
