@@ -10,7 +10,7 @@
 
 ![Aktuelle Tourne Control 3.6.2 Startseite](assets/vorschau_jpg/startseite-6-kacheln.jpg)
 
-*Softwarevorschau der aktuellen Version 3.6.2. Echte Fotos früherer Versionen sind weiter unten als Archiv verlinkt.*
+*Softwarevorschau der aktuellen Version 3.6.2.*
 
 | Aktuelle Startseite | Hauptmenü |
 |:--:|:--:|
@@ -89,12 +89,6 @@ Die Einstellungen führen zu Tankgröße, SuperSense-Diagnose, Victron-Geräten 
 *Aktuelle Softwarevorschau – Version 3.6.2, ohne untere Menüleiste.*
 
 
-## Archiv: echte Fotos früherer Firmwarestände
-
-Diese echten Displayfotos stammen von **älteren Versionen** und zeigen teilweise die inzwischen entfernte untere Menüleiste. Sie dokumentieren die Entwicklung, **nicht** das Layout der aktuellen 3.6.2:
-
-[Ältere Startseite](assets/fotos/display-startseite-v3-6.jpg) · [Wasser](assets/fotos/display-frischwasser-v3-5.jpg) · [Batterie](assets/fotos/display-batterie-aelter.jpg) · [Solar](assets/fotos/display-solar-aelter.jpg) · [Ladegerät](assets/fotos/display-ladegeraet-aelter.jpg) · [Einstellungen](assets/fotos/display-einstellungen-aelter.jpg).
-
 ## Installation: in drei Schritten
 
 1. [**Einrichtungsassistent auf GitHub Pages öffnen**](https://huehnerfluesterer.github.io/tourne-control/einrichten.html). Vorhandene Geräte auswählen, **Bluetooth-MAC** und bei Victron die **32-stelligen BLE-Schlüssel** eingeben; optional Startkachel-Namen ändern. Der Generator unterstützt 16 Kombinationen aus SuperSense, SmartShunt, SmartSolar und IP22, einschließlich der Shelly-/BLE-Basis ohne diese vier Geräte.
@@ -118,8 +112,7 @@ Details mit Fehlersuche: [**Installationsanleitung**](docs/ANLEITUNG.md) oder [*
 │   ├── secrets.example.yaml # Platzhalter, niemals echte Schlüssel hochladen
 │   └── *.png                # PNGs, direkt neben der YAML erforderlich
 ├── assets/
-│   ├── fotos/               # Echte, teilweise ältere Displayfotos (Archiv)
-│   ├── vorschau/            # Korrigierte Softwarevorschauen als PNG
+│   ├── vorschau/            # Aktuelle Softwarevorschauen als PNG
 │   └── vorschau_jpg/        # Aktuelle Softwarevorschauen als JPG
 ├── docs/
 │   ├── ANLEITUNG.md

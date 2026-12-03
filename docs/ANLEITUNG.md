@@ -14,11 +14,43 @@
 
 ## 2. Die aktuelle Oberfläche
 
-![Sechs Startkacheln](../assets/vorschau_jpg/startseite-6-kacheln.jpg)
+### Startseite
+
+![Startseite Tourne Control 3.6.2](../assets/vorschau_jpg/startseite-6-kacheln.jpg){ width=70% }
 
 Die Startseite zeigt die sechs Kacheln **Wasser**, **Batterie**, **Solar**, **Ladegerät**, **Innen** und **Außen**. Durch Antippen öffnet sich die jeweilige Detailseite beziehungsweise die Klimasensor-Einrichtung. Nicht konfigurierte oder nicht erreichbare Sensoren erscheinen als `--`.
 
 Oben links befindet sich **nur auf der Startseite** das Hamburger-Menü. Es enthält **Verbrauch**, **Meldungen**, **Klimasensoren** und **Einstellungen**. Das Bluetooth-Symbol oben rechts öffnet die BLE-Geräteliste. Auf den Unterseiten führt der Zurück-Pfeil zur übergeordneten Ansicht. Es gibt auf Unterseiten **keine Klimaleiste** und keinen Warnpunkt am Hamburger.
+
+### Frischwasser
+
+![Frischwasser Tourne Control 3.6.2](../assets/vorschau_jpg/frischwasser.jpg){ width=62% }
+
+Die Frischwasserseite zeigt den Füllstand in **Prozent** und **Liter**. Die Tankfüllung wird **von unten nach oben** innerhalb der Tankkontur dargestellt. Zusätzlich werden Tankgröße, Restreichweite, Wassertemperatur und Verbrauch bisher angezeigt.
+
+### Batterie
+
+![Batterie Tourne Control 3.6.2](../assets/vorschau_jpg/batterie.jpg){ width=62% }
+
+Die Batterieseite zeigt Ladezustand (%), Spannung (V), Strom (A) und verbrauchte Kapazität (Ah). Die Ah-Angabe stammt vom SmartShunt-Zähler und ist **kein** automatischer 24-h-Verbrauch.
+
+### Solar
+
+![Solar Tourne Control 3.6.2](../assets/vorschau_jpg/solar.jpg){ width=62% }
+
+Die Solarseite zeigt PV-Leistung (W), Ladestrom (A), Batteriespannung (V), Tagesertrag (kWh) und Ladestatus. Der Tagesertrag wird direkt aus dem SmartSolar-MPPT übernommen.
+
+### Ladegerät
+
+![Ladegerät Tourne Control 3.6.2](../assets/vorschau_jpg/ladegeraet.jpg){ width=62% }
+
+Die Ladegeräteseite zeigt DC-Ladeleistung (W), Ladespannung (V), Ladestrom (A) und Ladestatus.
+
+### Einstellungen
+
+![Einstellungen Tourne Control 3.6.2](../assets/vorschau_jpg/einstellungen.jpg){ width=62% }
+
+Die Einstellungsseite enthält Version, Tankgröße, SuperSense-Diagnose, Victron-Geräte und Warnschwellen sowie die Tasten **Tag** und **Nacht**.
 
 ## 3. Generator verwenden
 
@@ -60,7 +92,7 @@ Die Shelly-Zuordnung ist unabhängig von den vier auswählbaren Hauptmessgeräte
 | Seite | Messwerte / Funktion | Besonderheit |
 |---|---|---|
 | Startseite | Wasser, Batterie, Solar, Ladegerät, Innen, Außen | Sechs gleich große Kacheln |
-| Frischwasser | Prozent, Liter, Tankgrafik, Tankgröße, Verbrauch, Restreichweite | Vertikale Füllung. Testkalibrierung noch prüfen |
+| Frischwasser | Prozent, Liter, Tankgrafik, Tankgröße, Verbrauch, Restreichweite | Vertikale Füllung im Tank |
 | Batterie | SOC %, Spannung V, Strom A, verbrauchte Ah | Ah-Zähler des SmartShunt, nicht 24-h-Verbrauch |
 | Solar | PV-Leistung W, Ladestrom A, Batteriespannung V, Tagesertrag kWh, Status | Tagesertrag direkt aus SmartSolar |
 | Ladegerät | DC-Leistung W, Spannung V, Strom A, Ladestatus | Victron-BLE-Daten erforderlich |
@@ -98,8 +130,8 @@ Wasser- und Batteriewarnungen nutzen die in den Einstellungen gesetzten Grenzwer
 - `demo.html`: Bildgalerie der Funktionen.
 - `firmware/camper-control.yaml`: aktuelle volle Grundkonfiguration mit sieben `!secret`-Verweisen.
 - `firmware/*.png`: benötigte Grafiken im selben Ordner wie die YAML.
-- `assets/fotos`: echte Displayfotos, zum Teil frühere Versionen.
-- `assets/vorschau`: Softwarebilder, keine echten Hardwarefotos.
+- `assets/vorschau`: aktuelle Softwarebilder als PNG.
+- `assets/vorschau_jpg`: aktuelle Softwarebilder als JPG.
 - `README.md`: GitHub-Startdokumentation.
 
 Für GitHub Pages unter **Settings → Pages** Branch `main`, Ordner `/(root)` auswählen und die Dateien im Repository-Hauptverzeichnis hochladen. Danach funktioniert `https://huehnerfluesterer.github.io/tourne-control/`, sofern das Repository unter diesem Namen öffentlich bereitgestellt ist und GitHub Pages aktiviert wurde.
