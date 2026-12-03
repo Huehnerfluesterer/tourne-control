@@ -1,0 +1,12 @@
+# Änderungen – Tourne Control
+
+## 3.6.2 – 2026-12-03 (aktuelle Veröffentlichung)
+
+- Versionsbezeichnung ohne „BETA“; Einstellungsanzeige auf **Version 3.6.2** angepasst.
+- Sechs gleich große Startkacheln: Wasser, Batterie, Solar, Ladegerät, Innen, Außen.
+- Hamburger-Menü ausschließlich auf der Startseite: Verbrauch, Meldungen, Klimasensoren, Einstellungen.
+- Unterseiten nur mit Zurück-Pfeil; untere Klimaleiste und roter Menüpunkt entfallen.
+- SuperSense, Victron-Daten, Bluetooth-Scanner, Wasserverbrauch, Reichweite und Meldungslogik aus vorherigen Entwicklungsständen übernommen.
+- Neu: GitHub-Pages-Einrichtungsassistent für 16 Kombinationen, bebilderte README, HTML-Galerie und Installationsanleitung.
+
+**Prüfstatus:** Struktur-/Gerätevarianten-Prüfung abgeschlossen; vollständige ESPHome-Kompilierung und umfassende Hardwaretests stehen noch aus. Keine Aussage über zertifizierte Stabilität.
