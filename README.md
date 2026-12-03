@@ -8,25 +8,25 @@
 
 ## Das Display
 
-![Tourne Control – echtes Foto der Startseite](assets/fotos/display-startseite-v3-6.jpg)
+![Aktuelle Tourne Control 3.6.2 Startseite](assets/vorschau_jpg/startseite-6-kacheln.jpg)
 
-*Echtes Displayfoto mit der vorherigen Klima-Fußleiste (V3.6). In V3.6.2 sind Innen und Außen als zwei gleich große Kacheln in das 2×3-Raster integriert.*
+*Softwarevorschau der aktuellen Version 3.6.2. Echte Fotos früherer Versionen sind weiter unten als Archiv verlinkt.*
 
 | Aktuelle Startseite | Hauptmenü |
 |:--:|:--:|
-| ![Sechs Kacheln, Softwarevorschau](assets/vorschau/startseite-6-kacheln.png) | ![Vier-Punkte-Menü, Softwarevorschau](assets/vorschau/hamburger-4-punkte.png) |
+| ![Sechs Kacheln, Softwarevorschau](assets/vorschau_jpg/startseite-6-kacheln.jpg) | ![Vier-Punkte-Menü, Softwarevorschau](assets/vorschau_jpg/hamburger-4-punkte.jpg) |
 
 *Softwarevorschauen zeigen die aktuelle Gestaltung. Keine Fotos von exakt dieser Release-Firmware.*
 
 Die Startseite zeigt **sechs gleich breite Kacheln**: Wasser, Batterie, Solar, Ladegerät, Innenklima und Außentemperatur. Das **Hamburger-Menü gibt es nur auf der Startseite** und enthält genau vier Punkte: Verbrauch, Meldungen, Klimasensoren und Einstellungen. Auf Unterseiten führt links oben ein Zurück-Pfeil zur übergeordneten Seite. Es gibt dort keine untere Menü- oder Klimaleiste.
 
-## Funktionen mit Displayfotos
+## Funktionen mit aktuellen Softwarevorschauen
 
 ### 💧 Frischwasser – SuperSense SSBT
 
-![Echtes Frischwasser-Display](assets/fotos/display-frischwasser-v3-5.jpg)
+![Frischwasser 3.6.2 – Softwarevorschau](assets/vorschau_jpg/frischwasser.jpg)
 
-*Echtes Foto einer älteren Firmware mit der früheren unteren Menüleiste. Die aktuelle V3.6.2 hat keine untere Menüleiste auf Unterseiten.*
+*Aktuelle Softwarevorschau ohne untere Menüleiste; 60 % sind Beispielwerte.*
 
 Der SuperSense liefert Wasserstand und einen aus der eingestellten Tankgröße abgeleiteten Literwert. Die Tankfüllung wird **von unten nach oben** innerhalb der Tankkontur angezeigt. Weitere Felder: Tankgröße, errechnete Restreichweite, Wassertemperatur (`-- °C`, nicht angeschlossen) und Verbrauchsmenge. **Der SuperSense-Autostart nutzt die getestete GATT-Startsequenz `0E 01 02 03 04 05 06`.** Die Kalibrierung mit Referenzwert 2500 stammt aus einem Kanister-Test; **vor dem Einsatz am realen Wohnmobiltank prüfen und neu kalibrieren**.
 
@@ -34,25 +34,25 @@ Der Wasserverbrauch wird aus der Füllstandsentnahme über 15-Minuten-Zeitfenste
 
 ### 🔋 Batterie – Victron SmartShunt
 
-![Echtes Batterie-Display](assets/fotos/display-batterie-aelter.jpg)
+![Batterie 3.6.2 – Softwarevorschau](assets/vorschau_jpg/batterie.jpg)
 
-*Früheres echtes Displayfoto. In 3.6.2 sind die Messwerte in den neueren abgerundeten Info-Kacheln angeordnet.*
+*Aktuelle Softwarevorschau.*
 
 Anzeige von Ladezustand (%) sowie Spannung (V), Strom (A) und verbrauchter Kapazität (Ah). Die Ah-Angabe stammt vom **SmartShunt-Zähler seit dessen Synchronisation/Vollladung**, nicht automatisch aus den letzten 24 Stunden. Der Batteriefluss in der Verbrauchsübersicht wird aus Batteriespannung × Strom berechnet und zeigt die **Nettoleistung an der Batterie**, nicht den gesamten Verbrauch aller 12-V-Geräte.
 
 ### ☀️ Solar – Victron SmartSolar MPPT
 
-![Echtes Solar-Display](assets/fotos/display-solar-aelter.jpg)
+![Solar 3.6.2 – Softwarevorschau](assets/vorschau_jpg/solar.jpg)
 
-*Früheres echtes Displayfoto; das aktuelle Design verwendet zusätzlich große Symbole und Kacheln.*
+*Aktuelle Softwarevorschau.*
 
 Anzeige von PV-Leistung (W), Ladestrom (A), Batteriespannung (V), Tagesertrag (kWh) und Ladestatus. Der Tagesertrag wird direkt aus dem vom MPPT bereitgestellten `YIELD_TODAY`-Wert gelesen.
 
 ### 🔌 Ladegerät – Victron Blue Smart IP22
 
-![Echtes Ladegeräte-Display](assets/fotos/display-ladegeraet-aelter.jpg)
+![Ladegerät 3.6.2 – Softwarevorschau](assets/vorschau_jpg/ladegeraet.jpg)
 
-*Früheres echtes Displayfoto; in der aktuellen Ansicht werden die Informationen in Kacheln dargestellt.*
+*Aktuelle Softwarevorschau.*
 
 Anzeige von DC-Ladeleistung (W), Batteriespannung (V), Ladestrom (A) und Ladestatus. Je nach Ladegerät und BLE-Protokoll kann die Kompatibilität abweichen; vorgesehen ist der im Projekt verwendete Victron-BLE-Datentyp.
 
@@ -64,7 +64,7 @@ Anzeige von DC-Ladeleistung (W), Batteriespannung (V), Ladestrom (A) und Ladesta
 
 ### 📊 Verbrauch
 
-![Softwarevorschau der Verbrauchsseite](assets/vorschau/verbrauch.png)
+![Softwarevorschau der Verbrauchsseite](assets/vorschau_jpg/verbrauch.jpg)
 
 *Softwarevorschau mit Beispielzahlen; nicht die echten Messwerte deines Displays.*
 
@@ -72,7 +72,7 @@ Fünf Felder: Batteriefluss (W), Wasserverbrauch (L), Solar-Tagesertrag (kWh), e
 
 ### 🔔 Meldungen
 
-![Softwarevorschau der Meldungsseite](assets/vorschau/meldungen.png)
+![Softwarevorschau der Meldungsseite](assets/vorschau_jpg/meldungen.jpg)
 
 *Softwarevorschau mit fiktiven Warnungen; die reale Anzeige entsteht aus den Sensorwerten.*
 
@@ -84,9 +84,16 @@ Tippen auf das Bluetooth-Symbol der Startseite öffnet eine BLE-Umgebungsliste. 
 
 Die Einstellungen führen zu Tankgröße, SuperSense-Diagnose, Victron-Geräten und Warnschwellen. Die Day/Night-Tasten ändern die Displayhelligkeit.
 
-![Echtes Foto der Einstellungen](assets/fotos/display-einstellungen-aelter.jpg)
+![Einstellungen 3.6.2 – Softwarevorschau](assets/vorschau_jpg/einstellungen.jpg)
 
-*Früheres reales Displayfoto. Die aktuellen Unterseiten benutzen nur den Zurück-Pfeil und keine Fußnavigation.*
+*Aktuelle Softwarevorschau – Version 3.6.2, ohne untere Menüleiste.*
+
+
+## Archiv: echte Fotos früherer Firmwarestände
+
+Diese echten Displayfotos stammen von **älteren Versionen** und zeigen teilweise die inzwischen entfernte untere Menüleiste. Sie dokumentieren die Entwicklung, **nicht** das Layout der aktuellen 3.6.2:
+
+[Ältere Startseite](assets/fotos/display-startseite-v3-6.jpg) · [Wasser](assets/fotos/display-frischwasser-v3-5.jpg) · [Batterie](assets/fotos/display-batterie-aelter.jpg) · [Solar](assets/fotos/display-solar-aelter.jpg) · [Ladegerät](assets/fotos/display-ladegeraet-aelter.jpg) · [Einstellungen](assets/fotos/display-einstellungen-aelter.jpg).
 
 ## Installation: in drei Schritten
 
@@ -111,8 +118,9 @@ Details mit Fehlersuche: [**Installationsanleitung**](docs/ANLEITUNG.md) oder [*
 │   ├── secrets.example.yaml # Platzhalter, niemals echte Schlüssel hochladen
 │   └── *.png                # PNGs, direkt neben der YAML erforderlich
 ├── assets/
-│   ├── fotos/               # Echte, teilweise ältere Displayfotos
-│   └── vorschau/            # Als Vorschau gekennzeichnete Illustrationen
+│   ├── fotos/               # Echte, teilweise ältere Displayfotos (Archiv)
+│   ├── vorschau/            # Korrigierte Softwarevorschauen als PNG
+│   └── vorschau_jpg/        # Aktuelle Softwarevorschauen als JPG
 ├── docs/
 │   ├── ANLEITUNG.md
 │   └── ANLEITUNG.pdf

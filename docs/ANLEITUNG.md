@@ -14,7 +14,7 @@
 
 ## 2. Die aktuelle Oberfläche
 
-![Sechs Startkacheln](../assets/vorschau/startseite-6-kacheln.png)
+![Sechs Startkacheln](../assets/vorschau_jpg/startseite-6-kacheln.jpg)
 
 Die Startseite zeigt die sechs Kacheln **Wasser**, **Batterie**, **Solar**, **Ladegerät**, **Innen** und **Außen**. Durch Antippen öffnet sich die jeweilige Detailseite beziehungsweise die Klimasensor-Einrichtung. Nicht konfigurierte oder nicht erreichbare Sensoren erscheinen als `--`.
 
