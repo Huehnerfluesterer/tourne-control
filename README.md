@@ -1,4 +1,4 @@
-# Camper Control – Projekt umgezogen
+# Tourne Control – Projekt umgezogen
 
 > [!IMPORTANT]
 > Dieses Projekt ist umgezogen und wird in diesem Repository
