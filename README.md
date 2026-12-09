@@ -1,14 +1,21 @@
-# Tourne Control – Projekt umgezogen
+# 🚐 Tourne Control – Projekt umgezogen!
 
 > [!IMPORTANT]
-> Dieses Projekt ist umgezogen und wird in diesem Repository
-> nicht mehr weiterentwickelt.
+> Tourne Control heißt jetzt **Camper Control**.
+> Dieses Repository und die bisherige Webseite werden
+> nicht mehr weitergeführt.
 
-## Neues Repository
+## 🏠 Neues Zuhause
 
-➡️ [Camper Control – neues Zuhause](https://github.com/Huehnerfluesterer/camper-control)
+- **GitHub:** [Camper Control](https://github.com/Huehnerfluesterer/camper-control)
+- **Webseite:** [Camper Control](https://huehnerfluesterer.github.io/camper-control/)
 
-Alle weiteren Updates, Releases, Dokumentationen und
-Fehlermeldungen findet ihr im neuen Repository.
+## 🔄 Weiterentwicklung
+
+Alle zukünftigen Updates, Releases, Dokumentationen
+und Fehlerbehebungen erfolgen ausschließlich unter
+dem neuen Projektnamen Camper Control.
 
 Bitte aktualisiert eure Lesezeichen und Verlinkungen.
+
+Vielen Dank für eure Unterstützung! ❤️
